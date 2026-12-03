@@ -1,0 +1,12 @@
+{
+  "name": "IronLog Workout Tracker",
+  "short_name": "IronLog",
+  "description": "Private offline workout tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101318",
+  "theme_color": "#101318",
+  "orientation": "portrait",
+  "icons": []
+}
